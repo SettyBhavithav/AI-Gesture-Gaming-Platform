@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Outfit', Inter, system-ui, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #0f172a;
+  background-image:
+    radial-gradient(at 0% 0%, hsla(253, 16%, 7%, 1) 0, transparent 50%),
+    radial-gradient(at 50% 0%, hsla(225, 39%, 30%, 1) 0, transparent 50%),
+    radial-gradient(at 100% 0%, hsla(339, 49%, 30%, 1) 0, transparent 50%);
+  background-attachment: fixed;
+}
+
+@layer components {
+  .glass-panel {
+    @apply bg-white/10 backdrop-blur-md border border-white/20 shadow-xl;
+  }
+
+  .glass-card {
+    @apply bg-slate-900/60 backdrop-blur-sm border border-slate-700/50 hover:border-blue-500/50 transition-all duration-300 hover:shadow-blue-500/20 hover:shadow-lg hover:-translate-y-1;
+  }
+
+  .btn-primary {
+    @apply px-6 py-3 bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-500 hover:to-purple-500 text-white font-bold rounded-lg shadow-lg transition-all active:scale-95;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+/* [2025-10-13] Step 2: added index.html title and meta tags */
+
+/* [2025-10-14] Step 2: added dark theme background and flex container */
+
+/* [2025-10-15] Step 2: added video stream canvas container element */
+
+/* [2025-10-16] Step 2: initialized Hands detector in App.js */
+
+/* [2025-10-17] Step 2: rendered raw video feed onto canvas */
+
+/* [2025-10-18] Step 2: extracted 2D landmark coordinates */
+
+/* [2025-10-19] Step 2: styled landmark points in neon green */
+
+/* [2025-10-20] Step 2: added paddle rendering function */
+
+/* [2025-10-21] Step 2: added requestAnimationFrame game loop */
+
+/* [2025-10-22] Step 2: added score increase when ball hits paddle */
+
+/* [2025-10-23] Step 2: added restart game button in App.js */
+
+/* [2025-10-24] Step 2: added glassmorphism card background */
+
+/* [2025-10-25] Step 2: added /api/health and /api/score endpoints */
+
+/* [2025-10-26] Step 2: allowed requests from frontend localhost port */
+
+/* [2025-10-27] Step 2: displayed leaderboard */
+
+/* [2025-10-28] Step 2: added visual particle effect on canvas */
+
+/* [2025-10-29] Step 2: added dynamic resize listener */
+
+/* [2025-10-30] Step 2: rendered pause menu overlay */
+
+/* [2025-10-31] Step 2: increased game smoothness */
+
+/* [2025-11-01] Step 2: added sound toggle button in UI */
