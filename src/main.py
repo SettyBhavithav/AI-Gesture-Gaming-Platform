@@ -2,3 +2,5 @@
 # Initial project architecture setup for multi-game AI gesture platform
 
 # Calculated knee and elbow flex joint angles using trigonometric dot product
+
+# Created gesture classifier for squat and jump detection in fitness games
