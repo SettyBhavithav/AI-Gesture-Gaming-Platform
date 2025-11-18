@@ -4,3 +4,5 @@
 # Calculated knee and elbow flex joint angles using trigonometric dot product
 
 # Created gesture classifier for squat and jump detection in fitness games
+
+# Configured full body posture calibration step before launching games
