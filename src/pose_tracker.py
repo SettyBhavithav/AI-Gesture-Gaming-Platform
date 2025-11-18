@@ -4,3 +4,5 @@
 # Built Fruit Ninja slicing game module with real-time hand gesture tracking
 
 # Mapped user jumping posture to trigger avatar dodge action
+
+# Handled webcam frame latency spikes gracefully during intense tracking
