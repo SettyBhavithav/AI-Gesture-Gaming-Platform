@@ -8,3 +8,5 @@
 # Configured full body posture calibration step before launching games
 
 # Updated project requirements in requirements.txt with OpenCV and MediaPipe
+
+# Applied particle explosion effect when slicing target fruit items
