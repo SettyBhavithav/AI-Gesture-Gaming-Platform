@@ -8,3 +8,5 @@
 # Saved gesture tracking overlay rendering to sample media directory
 
 # Added detailed docstrings for posture analyzer and blade renderer classes
+
+# Created unit tests for joint angle computation and vector slicing math
