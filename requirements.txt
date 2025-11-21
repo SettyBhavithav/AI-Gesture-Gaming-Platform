@@ -6,3 +6,5 @@
 # Integrated Pygame sound mixer for slicing audio and combo streak sounds
 
 # Created main arcade game launcher menu with touchless navigation
+
+# Cleaned up temporary video recording cache files from asset folder
