@@ -10,3 +10,5 @@
 # Updated project requirements in requirements.txt with OpenCV and MediaPipe
 
 # Applied particle explosion effect when slicing target fruit items
+
+# Removed temporary test video recordings from asset directory
