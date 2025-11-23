@@ -10,3 +10,5 @@
 # Fixed blade trajectory flickering by applying Kalman filter smoothing
 
 # Calibrated gesture detection confidence threshold to 0.75 for stability
+
+# Added high score leaderboards by persisting player stats to JSON database
