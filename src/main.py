@@ -12,3 +12,5 @@
 # Applied particle explosion effect when slicing target fruit items
 
 # Removed temporary test video recordings from asset directory
+
+# Added audio volume mute button in top navigation bar
