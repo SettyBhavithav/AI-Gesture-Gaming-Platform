@@ -14,3 +14,5 @@
 # Removed temporary test video recordings from asset directory
 
 # Added audio volume mute button in top navigation bar
+
+# Tested gesture recognition accuracy with different clothing colors
