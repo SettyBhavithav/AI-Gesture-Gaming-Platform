@@ -12,3 +12,5 @@
 # Created unit tests for joint angle computation and vector slicing math
 
 # Adjusted slice detection velocity threshold to prevent accidental cuts
+
+# Removed deprecated OpenCV tracking helper functions from project codebase
