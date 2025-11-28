@@ -16,3 +16,5 @@
 # Removed deprecated OpenCV tracking helper functions from project codebase
 
 # Tuned Kalman filter process noise parameters for responsive blade motion
+
+# Updated README installation guide for configuring MediaPipe C++ bindings
