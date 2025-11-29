@@ -18,3 +18,5 @@
 # Added sensitivity customization sliders in arcade settings menu
 
 # Added pause game overlay menu triggered by hands-over-head posture
+
+# Removed temporary performance benchmark log files from project directory
