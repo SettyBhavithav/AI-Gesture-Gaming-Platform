@@ -22,3 +22,5 @@
 # Monitored GPU memory utilization during high-resolution webcam tracking
 
 # Added animated visual combo streaks on top player navigation bar
+
+# Tested body posture tracking under low ambient room lighting conditions
