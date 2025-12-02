@@ -22,3 +22,5 @@
 # Removed temporary performance benchmark log files from project directory
 
 # Created interactive body posture tutorial showing alignment guides
+
+# Added keyboard input override controls when webcam is offline
