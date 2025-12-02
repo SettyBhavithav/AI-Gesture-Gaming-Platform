@@ -20,3 +20,5 @@
 # Fixed audio channel latency during rapid fruit slicing sound effects
 
 # Adjusted camera aspect ratio to 16:9 for wide-angle body tracking
+
+# Cleaned up debugging print statements in landmark processing loop
