@@ -22,3 +22,5 @@
 # Adjusted camera aspect ratio to 16:9 for wide-angle body tracking
 
 # Cleaned up debugging print statements in landmark processing loop
+
+# Fixed Pygame window focus loss handling on desktop environments
