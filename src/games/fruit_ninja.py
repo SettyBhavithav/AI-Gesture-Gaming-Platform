@@ -22,3 +22,5 @@
 # Created unit tests for posture classifier jump and squat detection
 
 # Aligned dark mode color palette across Pygame overlay interfaces
+
+# Updated cross-platform setup script for Windows and Linux execution
