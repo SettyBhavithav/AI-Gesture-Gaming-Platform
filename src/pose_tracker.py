@@ -24,3 +24,5 @@
 # Created interactive body posture tutorial showing alignment guides
 
 # Added keyboard input override controls when webcam is offline
+
+# Configured skeletal stick figure visualization overlay for debugging
