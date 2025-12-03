@@ -24,3 +24,5 @@
 # Aligned dark mode color palette across Pygame overlay interfaces
 
 # Updated cross-platform setup script for Windows and Linux execution
+
+# Removed temporary build artifacts before final code packaging
