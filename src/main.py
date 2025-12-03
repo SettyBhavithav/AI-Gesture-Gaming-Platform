@@ -24,3 +24,5 @@
 # Added animated visual combo streaks on top player navigation bar
 
 # Tested body posture tracking under low ambient room lighting conditions
+
+# Verified memory release after destroying MediaPipe pipeline instance
