@@ -26,3 +26,5 @@
 # Updated cross-platform setup script for Windows and Linux execution
 
 # Removed temporary build artifacts before final code packaging
+
+# Verified Python code formatting using Black autoformatter
