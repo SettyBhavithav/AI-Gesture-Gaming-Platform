@@ -26,3 +26,5 @@
 # Added keyboard input override controls when webcam is offline
 
 # Configured skeletal stick figure visualization overlay for debugging
+
+# Fixed rare coordinate normalization overflow on camera boundary edges
