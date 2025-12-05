@@ -28,3 +28,5 @@
 # Verified memory release after destroying MediaPipe pipeline instance
 
 # Configured author metadata and license file in project root directory
+
+# Initial project architecture setup for multi-game AI gesture platform
