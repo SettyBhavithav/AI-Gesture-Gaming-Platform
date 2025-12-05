@@ -26,3 +26,5 @@
 # Tested body posture tracking under low ambient room lighting conditions
 
 # Verified memory release after destroying MediaPipe pipeline instance
+
+# Configured author metadata and license file in project root directory
