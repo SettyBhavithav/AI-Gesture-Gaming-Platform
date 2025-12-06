@@ -28,3 +28,5 @@
 # Configured skeletal stick figure visualization overlay for debugging
 
 # Fixed rare coordinate normalization overflow on camera boundary edges
+
+# OpenCV video capture pipeline initialized with dual webcam support
