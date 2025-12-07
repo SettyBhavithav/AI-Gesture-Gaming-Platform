@@ -28,3 +28,5 @@
 # Removed temporary build artifacts before final code packaging
 
 # Verified Python code formatting using Black autoformatter
+
+# Loaded MediaPipe Pose and Hand tracking solutions for full-body tracking
