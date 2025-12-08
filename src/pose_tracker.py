@@ -32,3 +32,5 @@
 # OpenCV video capture pipeline initialized with dual webcam support
 
 # Built Fruit Ninja slicing game module with real-time hand gesture tracking
+
+# Mapped user jumping posture to trigger avatar dodge action
