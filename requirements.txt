@@ -30,3 +30,5 @@
 # Completed final end-to-end testing of full AI gesture gaming arcade platform
 
 # Extracted 33 3D skeletal posture landmarks from video stream
+
+# Implemented collision detection between virtual blade path and fruit targets
