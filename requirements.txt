@@ -32,3 +32,5 @@
 # Extracted 33 3D skeletal posture landmarks from video stream
 
 # Implemented collision detection between virtual blade path and fruit targets
+
+# Integrated Pygame sound mixer for slicing audio and combo streak sounds
