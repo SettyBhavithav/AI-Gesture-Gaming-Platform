@@ -36,3 +36,5 @@
 # Created gesture classifier for squat and jump detection in fitness games
 
 # Configured full body posture calibration step before launching games
+
+# Updated project requirements in requirements.txt with OpenCV and MediaPipe
