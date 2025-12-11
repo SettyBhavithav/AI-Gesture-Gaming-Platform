@@ -34,3 +34,5 @@
 # Mapped index finger tip velocity vector to virtual blade slicing trajectory
 
 # Added dark theme HUD display showing player score combos and game timer
+
+# Saved gesture tracking overlay rendering to sample media directory
