@@ -36,3 +36,5 @@
 # Mapped user jumping posture to trigger avatar dodge action
 
 # Handled webcam frame latency spikes gracefully during intense tracking
+
+# Fixed blade trajectory flickering by applying Kalman filter smoothing
