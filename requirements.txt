@@ -40,3 +40,5 @@
 # Cleaned up temporary video recording cache files from asset folder
 
 # Reviewed FPS performance optimization across multi-threaded video pipelines
+
+# Configured full screen toggle mode for Pygame arcade launcher
