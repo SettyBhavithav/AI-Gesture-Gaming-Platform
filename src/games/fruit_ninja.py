@@ -40,3 +40,5 @@
 # Added detailed docstrings for posture analyzer and blade renderer classes
 
 # Created unit tests for joint angle computation and vector slicing math
+
+# Adjusted slice detection velocity threshold to prevent accidental cuts
