@@ -42,3 +42,5 @@
 # Calibrated gesture detection confidence threshold to 0.75 for stability
 
 # Added high score leaderboards by persisting player stats to JSON database
+
+# Updated Pygame main event loop to handle OS window signals cleanly
