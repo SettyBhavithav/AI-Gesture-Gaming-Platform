@@ -42,3 +42,5 @@
 # Reviewed FPS performance optimization across multi-threaded video pipelines
 
 # Configured full screen toggle mode for Pygame arcade launcher
+
+# Fixed shoulder landmark coordinate drift when user leans backward
