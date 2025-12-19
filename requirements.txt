@@ -44,3 +44,5 @@
 # Configured full screen toggle mode for Pygame arcade launcher
 
 # Fixed shoulder landmark coordinate drift when user leans backward
+
+# Cleaned up draft game state variables from main controller module
