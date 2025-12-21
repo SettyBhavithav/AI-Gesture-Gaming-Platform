@@ -48,3 +48,5 @@
 # Tuned Kalman filter process noise parameters for responsive blade motion
 
 # Updated README installation guide for configuring MediaPipe C++ bindings
+
+# Created unit tests for posture classifier jump and squat detection
