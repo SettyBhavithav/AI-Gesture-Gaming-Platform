@@ -48,3 +48,5 @@
 # Tested gesture recognition accuracy with different clothing colors
 
 # Verified Pygame score multiplier increment on consecutive fruit combos
+
+# Monitored GPU memory utilization during high-resolution webcam tracking
