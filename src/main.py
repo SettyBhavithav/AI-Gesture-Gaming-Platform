@@ -50,3 +50,5 @@
 # Verified Pygame score multiplier increment on consecutive fruit combos
 
 # Monitored GPU memory utilization during high-resolution webcam tracking
+
+# Added animated visual combo streaks on top player navigation bar
