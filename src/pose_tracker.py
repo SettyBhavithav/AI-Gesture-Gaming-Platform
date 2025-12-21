@@ -50,3 +50,5 @@
 # Added pause game overlay menu triggered by hands-over-head posture
 
 # Removed temporary performance benchmark log files from project directory
+
+# Created interactive body posture tutorial showing alignment guides
