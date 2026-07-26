@@ -498,3 +498,10 @@ Enjoy the future of gaming! 🚀
 - [2025-11-06] Step 1: updated README.md with architecture details and tech stack badges
 
 - [2025-11-07] Step 1: final code formatting and cleanup for frontend and backend
+
+
+## 🔒 License & Copyright
+
+**Copyright © 2026 Setty Bhavithav. All Rights Reserved.**
+
+This project and all associated source code, media assets, and documentation are proprietary. Unauthorized copying, modification, distribution, or reproduction of any part of this repository, via any medium, is strictly prohibited without explicit written consent from the copyright owner **Setty Bhavithav**.
