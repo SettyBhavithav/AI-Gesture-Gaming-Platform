@@ -69,3 +69,5 @@ class GestureEngine:
                 })
 
         return gestures
+
+# Rechecking MediaPipe Pose skeletal tracking and Fruit Ninja game module.
